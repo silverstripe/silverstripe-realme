@@ -157,7 +157,7 @@ environment. In this environment, RealMe provide all SSL certificates required t
 - The `mts_assert_saml_idp.cer` and `mts_login_saml_idp.cer` files are not correctly provided. You will need to manually add the following to the files:
   - Add a new line as line 1 of the file with the following: `-----BEGIN CERTIFICATE-----`
   - Add a new line as the last line of the file with the following: `-----END CERTIFICATE-----`
-- Ensure your `realme.yml` [configuration](docs/en/configuration.md) is complete (see above).
+- Ensure your `realme.yml` [configuration](01_configuration.md) is complete (see above).
 - Run the RealMe build task to validate your configuration and get the XML metadata to provide to MTS: `vendor/bin/sake tasks:RealMeSetupTask --forEnv=mts`
 - Save the XML output from the above task to an XML file, and upload this to MTS:
   - For a 'logon' integration, submit here: [MTS logon metadata upload](https://mtscloud.realme.govt.nz/Login/home).
